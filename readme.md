@@ -90,8 +90,7 @@ Todos os endpoints utilizam a base `http://localhost:8080/api/livros`
   "titulo": "1984",
   "autor": "George Orwell",
   "dono": "João",
-  "genero": "Distopia",
-  "status": "DISPONIVEL"
+  "genero": "Distopia"
 }
 ```
 
@@ -173,7 +172,7 @@ Muda o status do livro automaticamente para DISPONIVEL.
 
 **id_livros = 4f41a433-c2e6-4d34-afed-9b518de6b827**
 
-**PUT** `http://localhost:8080/api/livros/emprestimos/4f41a433-c2e6-4d34-afed-9b518de6b827/devolver`
+**PUT** `http://localhost:8080/api/livros/emprestimos/bfe2bd40-bb60-4972-87fd-38fb82eda768/devolver`
 
 **Resposta**
 ```json
